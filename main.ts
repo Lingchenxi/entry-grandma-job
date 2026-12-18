@@ -9,6 +9,16 @@
 // Rain inside them turns an outage into a household emergency.
 // Apologizing is the part grandma will nod at: that is real work.
 // Twenty-one words, one breath, no acronyms left unexplained.
+// Grandma does not need a diagram; she needs a household picture
+// she can hold in her head while the kettle is boiling.
+// Renting is a word with weight, bills, and a landlord attached,
+// which makes an abstract platform suddenly feel very concrete.
+// Rain indoors is the sort of disaster she instantly understands:
+// something is leaking where it absolutely should not leak.
+// Apologizing, meanwhile, is the invisible labor in every service job,
+// the part no dashboard measures and every customer remembers.
+// Put together, she hears responsibility, not technology.
+// That is the whole translation trick in a single breath.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const text =
