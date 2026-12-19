@@ -14,7 +14,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const text =
-  "Grandma, I spend all day moving tiny boxes on a screen six pixels left, then moving them back when my boss sees them.";
+  "Grandma, I build a button, strangers press it, it breaks, and I fix it by turning it off and on — in a meeting.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
@@ -37,3 +37,6 @@ writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
 // Moving boxes back is the whole job in one loop.
 // Boss seeing them triggers the reversal.
 // Second look 05:21: strongest scene-plus-reversal kept, wording final.
+// Optimization pass 2026-12-19 13:10 PST, eight candidates written.
+// Build, press, break, off-and-on: a job grandma can picture.
+// The meeting at the end is the modern-work punchline.
