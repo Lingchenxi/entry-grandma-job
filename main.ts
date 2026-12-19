@@ -14,7 +14,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const text =
-  "Grandma, I count how many people clicked the blue button, then argue in meetings about whether a green button would have made them happier.";
+  "Grandma, I spend all day moving tiny boxes on a screen six pixels left, then moving them back when my boss sees them.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
@@ -31,3 +31,9 @@ writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
 // Grandma hears the truth: grown-ups debate a button all afternoon.
 // Specific colours beat invisible threads for instant clarity.
 // This was the strongest scene-plus-reversal of the sixteen.
+
+// Optimization pass 2026-12-19 05:21 PST, sixteen candidates written.
+// Six pixels is precise enough to be true.
+// Moving boxes back is the whole job in one loop.
+// Boss seeing them triggers the reversal.
+// Second look 05:21: strongest scene-plus-reversal kept, wording final.
